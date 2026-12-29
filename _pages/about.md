@@ -1,6 +1,7 @@
 ---
 layout: about
 title: About
+description: James D. East is a research scientist at Carbon Mapper studying methane emissions, satellite remote sensing, inverse modeling, and air quality.
 permalink: /
 #subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Moto. Etc.
 subtitle: Research Scientist at Carbon Mapper
